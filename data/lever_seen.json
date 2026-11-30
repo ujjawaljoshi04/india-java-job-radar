@@ -20786,5 +20786,23 @@
     "company": "Wing Assistant",
     "title": "Chief of Staff to the Chief Product Officer",
     "baseline": false
+  },
+  "brillio-2:ea146d5d-f08b-4fa0-9ad4-696b63bca058": {
+    "first_seen": "2026-11-30T14:05:41.881151+00:00",
+    "company": "Brillio",
+    "title": "Lead Engineer - R01574428",
+    "baseline": false
+  },
+  "weekdayworks:ba24afef-1e43-4e3f-b221-6d07e9918476": {
+    "first_seen": "2026-11-30T14:05:41.881151+00:00",
+    "company": "Weekday",
+    "title": "AVP PMS Operations",
+    "baseline": false
+  },
+  "getwingapp:ec38a245-f2c7-4afb-9acb-13bb05a556fd": {
+    "first_seen": "2026-11-30T14:05:41.881151+00:00",
+    "company": "Wing Assistant",
+    "title": "TECHNICAL OPERATIONS SPECIALIST Full-Time - 21467",
+    "baseline": false
   }
 }
