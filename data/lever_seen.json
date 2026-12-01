@@ -20804,5 +20804,227 @@
     "company": "Wing Assistant",
     "title": "TECHNICAL OPERATIONS SPECIALIST Full-Time - 21467",
     "baseline": false
+  },
+  "lingarogroup:3b7e2ed4-246d-4346-87cd-afb364425ad8": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Lingaro",
+    "title": "BI Frontend Developer",
+    "baseline": false
+  },
+  "lingarogroup:e474f5d3-1789-4751-b8f7-e3e466bae2f7": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Lingaro",
+    "title": "Data Architect",
+    "baseline": false
+  },
+  "saviynt:a223c1a0-2f73-45aa-bd37-574796c5de3d": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Saviynt",
+    "title": "Strategic Account Executive - Bay Area",
+    "baseline": false
+  },
+  "saviynt:d6131886-0f50-41a4-a9c1-020f847372d4": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Saviynt",
+    "title": "Strategic Account Executive - Los Angeles",
+    "baseline": false
+  },
+  "veeva:b05dfefa-14f9-4187-a588-9ff026d0b269": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Account Partner - Veeva Basics",
+    "baseline": false
+  },
+  "veeva:fe8b0223-4fd6-48d7-9c95-ae9a861746e5": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Account Partner - Veeva Basics",
+    "baseline": false
+  },
+  "veeva:331e47f4-0f6f-4c79-ae05-7b1044107c79": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant",
+    "baseline": false
+  },
+  "veeva:919738d4-79bf-4cbc-962a-45aa23ccb12e": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Release Engineer",
+    "baseline": false
+  },
+  "veeva:c61aabaf-ea5a-4aba-9ec8-9587f76d98f0": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - China CRM",
+    "baseline": false
+  },
+  "veeva:f4de31e8-d985-4b5f-87d8-aa81e3ef6ceb": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - China CRM",
+    "baseline": false
+  },
+  "veeva:f12a6d28-1a1d-4af0-b95a-df6629eb48e6": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - Veeva QualityOne",
+    "baseline": false
+  },
+  "veeva:05a4d5d3-d7fd-4297-8a40-66ae692b93cc": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Project Manager Consultant - Clinical Data Services",
+    "baseline": false
+  },
+  "veeva:92aaa1f1-38ef-485b-aad1-cb1de36f9ce4": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Project Manager Consultant - Clinical Data Services",
+    "baseline": false
+  },
+  "veeva:2f1264b7-582e-427e-8ff8-da49a5cbeae5": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Consultant - AI Agents",
+    "baseline": false
+  },
+  "veeva:199b1d12-378c-44c8-8ff3-1f01b9105245": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Product Manager - Entity Resolution (OpenData)",
+    "baseline": false
+  },
+  "veeva:89d3a8ce-5d7d-4ac7-875b-1f3c5ed338b3": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Product Manager - Entity Resolution (OpenData)",
+    "baseline": false
+  },
+  "veeva:c58eaf6d-4a64-4d0c-8939-5f00703a526e": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Product Manager - Entity Resolution (OpenData)",
+    "baseline": false
+  },
+  "veeva:48dd28f0-4bb2-4c20-bab5-d5e1ba61ef22": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Software Engineer in Test",
+    "baseline": false
+  },
+  "veeva:8d5237a1-acf2-45e7-b956-8ab2136f7419": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Veeva Systems",
+    "title": "Software Engineer in Test",
+    "baseline": false
+  },
+  "brillio-2:47b0ec89-db1e-4a0d-8546-5fb97f9befab": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "Associate Director, Engineering - R01573741",
+    "baseline": false
+  },
+  "brillio-2:5b895b54-f9dd-45dc-a9b2-2004289da731": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "Data Specialist - R01573371",
+    "baseline": false
+  },
+  "brillio-2:7889bcbf-5f1d-4a9c-b3d8-e62613cd6038": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "IVR Product Owner with Conversational AI - R01573697",
+    "baseline": false
+  },
+  "brillio-2:979601f7-bc71-4623-b5c3-450bdb5dbecf": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "Project Manager - R01569929",
+    "baseline": false
+  },
+  "brillio-2:a3728cfb-ccbc-43bc-b501-ed4cd2a0cb84": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "Quality Engineer Automation - R01574449",
+    "baseline": false
+  },
+  "brillio-2:4cb4c0f4-ee41-46f5-83a2-a5081e0656c1": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "Senior BI Specialist (Sigma Computing) - R01574344",
+    "baseline": false
+  },
+  "brillio-2:51dd4fbb-bf74-48fe-a96a-ea4aa89df3c4": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Brillio",
+    "title": "Senior Data Specialist - R01574498",
+    "baseline": false
+  },
+  "acceldata:721c299b-538c-4647-9ec9-54bdf1746655": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Acceldata",
+    "title": "Staff Recruiter - GTM and Tech",
+    "baseline": false
+  },
+  "everbridge:15f12496-5a89-46fc-bfba-d0028ff80b75": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Everbridge",
+    "title": "GTM Engineer | Senior Sales Operations Analyst",
+    "baseline": false
+  },
+  "everbridge:4f4a0272-b61a-4179-914d-b14e5ccedeaa": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Everbridge",
+    "title": "People & Culture Systems Architect",
+    "baseline": false
+  },
+  "everbridge:6b3e8476-1a46-43bf-a5d0-e65aa37545ae": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Everbridge",
+    "title": "Senior Account Executive - DoD & Intelligence",
+    "baseline": false
+  },
+  "meesho:c676855d-db95-4dc4-b832-009eee03b19a": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Meesho",
+    "title": "Assistant Manager Finance – Logistics Intelligence",
+    "baseline": false
+  },
+  "meesho:a546643a-d392-43f2-9b29-db7adbedc318": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Meesho",
+    "title": "Cluster Head -Last Mile -Mumbai",
+    "baseline": false
+  },
+  "meesho:ad655bf5-ca64-456f-a7b5-7ce88216b32f": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Meesho",
+    "title": "Manager- M&A",
+    "baseline": false
+  },
+  "meesho:7c026d69-35b8-47f9-81c6-0c548cd0c962": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Meesho",
+    "title": "Senior Visual Designer",
+    "baseline": false
+  },
+  "wmg:40664933-159d-4670-9d7f-16f6d3f8d29b": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Warner Music Group",
+    "title": "Product Manager, Financial Operations",
+    "baseline": false
+  },
+  "getwingapp:b58b852c-bb42-4ba2-aa81-7e3fca3e2ad6": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Wing Assistant",
+    "title": "SaaS Onboarding Specialist Full-time | 21439",
+    "baseline": false
+  },
+  "getwingapp:ae30b4dc-dbbe-43d0-97a2-b0e175ffddee": {
+    "first_seen": "2026-12-01T21:41:00.148817+00:00",
+    "company": "Wing Assistant",
+    "title": "Talent Acquisition Manager",
+    "baseline": false
   }
 }
