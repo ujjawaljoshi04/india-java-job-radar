@@ -21026,5 +21026,293 @@
     "company": "Wing Assistant",
     "title": "Talent Acquisition Manager",
     "baseline": false
+  },
+  "lingarogroup:ac1399d0-b960-471b-bec4-e7d6fcafb790": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Lingaro",
+    "title": "SAP BW Developer/Architect",
+    "baseline": false
+  },
+  "azul:02bb95ba-62d0-433d-9b72-af0e40ca8eea": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Azul",
+    "title": "Director, Total Rewards & People",
+    "baseline": false
+  },
+  "saviynt:0223133c-7458-401b-bb55-7937ec151d24": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Saviynt",
+    "title": "Enterprise Account Executive - Bay Area",
+    "baseline": false
+  },
+  "saviynt:4f0dd74e-a3e9-44bb-8643-215b723c3f59": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Saviynt",
+    "title": "Enterprise Account Executive - Seattle",
+    "baseline": false
+  },
+  "saviynt:52712d5d-912e-427a-847f-db081779b1a6": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Saviynt",
+    "title": "Senior Sales Engineer - Bay Area",
+    "baseline": false
+  },
+  "saviynt:32b0bf9f-5445-4b7b-9af2-e4d072235b97": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Saviynt",
+    "title": "Senior Sales Engineer - San Francisco, Bay Area",
+    "baseline": false
+  },
+  "zimperium:72897385-c4c1-457f-824e-5a9196444d0c": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Zimperium",
+    "title": "Customer Success Manager",
+    "baseline": false
+  },
+  "veeva:03fb6d3a-54fd-4be4-b4e6-563660c79fa5": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - Master Data Management",
+    "baseline": false
+  },
+  "veeva:21f59f09-582f-466c-b1bf-3549059352a8": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - Master Data Management",
+    "baseline": false
+  },
+  "veeva:c536085f-0d05-4b80-908e-5cb84d186ac6": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - Master Data Management",
+    "baseline": false
+  },
+  "veeva:f209147a-063b-4c0f-a7a3-78f54494848d": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "HCP Access - Product Manager",
+    "baseline": false
+  },
+  "veeva:ba944f7c-7f5d-4ef3-9750-0454cb64f987": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Consultant - Data Analytics",
+    "baseline": false
+  },
+  "veeva:71c549a9-cfc2-43a1-b6e6-08dd9449f85e": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Consultant - Master Data Management (Remote)",
+    "baseline": false
+  },
+  "veeva:32e771ef-646e-44d1-a3d0-0d3498add81c": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Product Manager - Medical Grants Management",
+    "baseline": false
+  },
+  "veeva:57db602c-5666-4214-a891-5a193eeebb2b": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Product Manager - Medical Grants Management",
+    "baseline": false
+  },
+  "veeva:5c69834f-4711-4f4d-bf52-1f90cdf105b9": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Product Manager - Medical Grants Management",
+    "baseline": false
+  },
+  "veeva:3bb62c90-0494-40fc-b5d6-38555d309eaa": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Technical Consultant - Front-end Development",
+    "baseline": false
+  },
+  "veeva:b74fc15e-5253-406c-a9d0-9fb63ac90780": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Technical Consultant - Front-end Development",
+    "baseline": false
+  },
+  "veeva:140471e1-ee69-486f-bd1f-06c910b368eb": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Veeva Systems",
+    "title": "Vice President/Director - Quality Strategy - CPG",
+    "baseline": false
+  },
+  "brillio-2:2e87bbfb-69db-488d-be5b-c9f04441e8de": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Brillio",
+    "title": "Lead Engineer - R01574551",
+    "baseline": false
+  },
+  "brillio-2:73c321af-c7a7-4371-9dd1-770756e0efd1": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Brillio",
+    "title": "Product Owner - R01574530",
+    "baseline": false
+  },
+  "brillio-2:a4b44951-99ca-4519-a3af-f49978f124ae": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Brillio",
+    "title": "Senior AI Engineer - R01574528",
+    "baseline": false
+  },
+  "brillio-2:2845294f-42b4-4517-9738-34e8e5d80126": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01574552",
+    "baseline": false
+  },
+  "brillio-2:922bd5bd-ad35-45ec-ae9e-78820d91b389": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01574557",
+    "baseline": false
+  },
+  "brillio-2:d2b14485-c1ae-48f1-a085-546fcd6b52ba": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01574559",
+    "baseline": false
+  },
+  "everbridge:86380e98-d689-4b26-a242-ab147aacf164": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Everbridge",
+    "title": "Contract Specialist, NAMER",
+    "baseline": false
+  },
+  "bazaarvoice:8ec398ae-ce65-4204-a0b8-f92a7fe1ae30": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Bazaarvoice",
+    "title": "Associate Account Manager",
+    "baseline": false
+  },
+  "weekdayworks:aa9d6c80-f5e8-4693-a517-d2fc686cd62f": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "2D Event Visualiser",
+    "baseline": false
+  },
+  "weekdayworks:773599bf-c960-491b-90e9-590044ceecdb": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Area Manager Sales",
+    "baseline": false
+  },
+  "weekdayworks:c47d7212-d2f2-4a6a-8620-14a9c7e5c294": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Compliance Executive",
+    "baseline": false
+  },
+  "weekdayworks:b51cc44e-b3d2-4bed-8a46-4883e0b06794": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Data Management Analyst",
+    "baseline": false
+  },
+  "weekdayworks:b3e08e78-148a-4606-bffa-7ccdc8f03edd": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Full-Stack Engineer & Qlik Sense Developer",
+    "baseline": false
+  },
+  "weekdayworks:8d3bac5e-231e-4f6a-83e0-200c389b6d3b": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Furniture Designer",
+    "baseline": false
+  },
+  "weekdayworks:7459023a-fb6e-40f2-a4a8-c5523e37e980": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Legal and contract",
+    "baseline": false
+  },
+  "weekdayworks:1ab93ee8-a565-4ce3-9e19-fa6e1278f5af": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Marketing Head",
+    "baseline": false
+  },
+  "weekdayworks:ff498d54-400a-4ca8-b282-3487992234a6": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Regional Sales Manager",
+    "baseline": false
+  },
+  "weekdayworks:c82fccdd-a309-4f4f-8060-898a9a801875": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Release Manager",
+    "baseline": false
+  },
+  "weekdayworks:410b947e-f5f8-47af-82cd-20fb4df085e4": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Sales Intern",
+    "baseline": false
+  },
+  "weekdayworks:00b08a9d-e011-4c89-8e3f-72acc5cf4844": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "ThoughtSpot Developer",
+    "baseline": false
+  },
+  "weekdayworks:c0b25fbf-5543-4482-98c9-267ebf9bf4f2": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Weekday",
+    "title": "Travel Advisor",
+    "baseline": false
+  },
+  "meesho:4699e2bb-8067-46dd-8be7-e8f94e5b476c": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Meesho",
+    "title": "Trainee - Recruitment Coordinator",
+    "baseline": false
+  },
+  "wmg:1429e718-245a-43be-bfe3-ee338740db13": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Warner Music Group",
+    "title": "Engineering Manager,  Financial Operations Engineering",
+    "baseline": false
+  },
+  "wmg:00fc949b-db1a-40a7-895e-75d53f95795a": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Warner Music Group",
+    "title": "Senior Software Engineer,  Financial Operations Engineering",
+    "baseline": false
+  },
+  "wmg:6ce4e5f7-6e58-4c5a-a13a-4c2231bcebf2": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Warner Music Group",
+    "title": "Software Engineer,  Financial Operations Engineering",
+    "baseline": false
+  },
+  "getwingapp:6069ca89-9994-4ba7-a8be-5c92c5e1680e": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Wing Assistant",
+    "title": "Business Operations Lead – Customer Lifecycle",
+    "baseline": false
+  },
+  "getwingapp:f0be9d03-a9f2-4372-8e7b-7b4e48e6e12d": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Wing Assistant",
+    "title": "Business Operations Lead – Customer Lifecycle",
+    "baseline": false
+  },
+  "getwingapp:38f8c4c3-e5c5-4fae-9fed-daeb7ba11f5e": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Wing Assistant",
+    "title": "Customer Operations Lead – Onboarding & Activation",
+    "baseline": false
+  },
+  "getwingapp:9d2c1b66-72e2-4783-aa01-a25e3eb3f3ce": {
+    "first_seen": "2026-12-03T02:47:06.108218+00:00",
+    "company": "Wing Assistant",
+    "title": "Customer Operations Lead – Onboarding & Activation (copy)",
+    "baseline": false
   }
 }
