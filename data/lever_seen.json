@@ -21314,5 +21314,113 @@
     "company": "Wing Assistant",
     "title": "Customer Operations Lead – Onboarding & Activation (copy)",
     "baseline": false
+  },
+  "saviynt:ba7b3da6-f2aa-42d7-ab33-c9cd27a8f0d3": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Saviynt",
+    "title": "Regional Vice President, Field Sales",
+    "baseline": false
+  },
+  "saviynt:d06135f6-828d-4a77-8b10-dcffc228fc5a": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Saviynt",
+    "title": "Senior Advisory Solutions Engineer",
+    "baseline": false
+  },
+  "veeva:2b40a8bf-5573-4354-b6be-f769159674cd": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Veeva Systems",
+    "title": "Account Partner - MedTech Commercial Cloud",
+    "baseline": false
+  },
+  "veeva:f24e7047-c450-4fec-bcee-36038d9edbae": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Veeva Systems",
+    "title": "Account Partner - MedTech Commercial Cloud",
+    "baseline": false
+  },
+  "veeva:8fead34e-0893-4611-826a-277e54a5c8ce": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Veeva Systems",
+    "title": "Account Partner (Development Cloud) - Medical Device & Diagnostics",
+    "baseline": false
+  },
+  "veeva:9b35889d-64fa-457e-b2a9-356808d041b5": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Veeva Systems",
+    "title": "Japan Marketing Specialist",
+    "baseline": false
+  },
+  "veeva:cb1d8f67-a813-4f96-9df9-c295cd1aebe9": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Veeva Systems",
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "baseline": false
+  },
+  "veeva:42d20067-8ae3-4b54-aeb5-1557d3aa1e92": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Veeva Systems",
+    "title": "Product Manager - AI Agent",
+    "baseline": false
+  },
+  "brillio-2:3826b705-2254-4048-8825-fdcd61c34f7c": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Brillio",
+    "title": "Associate Engineer - R01574609",
+    "baseline": false
+  },
+  "brillio-2:6d6bde1f-54a7-46e7-beef-e55a0ee0e719": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Brillio",
+    "title": "Senior AI Engineer - R01574608",
+    "baseline": false
+  },
+  "brillio-2:af10eb90-4eac-4191-aef1-bbf8db5d2202": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Brillio",
+    "title": "Senior Manager, Sustainability - R01574606",
+    "baseline": false
+  },
+  "brillio-2:72884a59-3783-4601-b552-0ff70bb2f968": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Brillio",
+    "title": "Tech Specialist, Applications & Platforms - R01574603",
+    "baseline": false
+  },
+  "brillio-2:10af5588-f375-41d3-9f40-cd8138a2b183": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Brillio",
+    "title": "Tech Specialist, Digital Workplaces - R01574555",
+    "baseline": false
+  },
+  "sonatype:236377dd-85bf-4d6f-9e82-f1133fcb1232": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Sonatype",
+    "title": "Customer Success Manager",
+    "baseline": false
+  },
+  "sonatype:304ed253-5aa5-446d-b644-491cf80d28eb": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Sonatype",
+    "title": "Software Engineer Intern - 2027 Summer",
+    "baseline": false
+  },
+  "acceldata:765715cd-506f-49e3-99d9-a01b8fd01021": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Acceldata",
+    "title": "Senior Director of Revenue Operations",
+    "baseline": false
+  },
+  "everbridge:6bb16c0b-ed15-4424-81db-95e3109de591": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Everbridge",
+    "title": "Senior Account Executive",
+    "baseline": false
+  },
+  "weekdayworks:23727bef-6270-4878-9d2b-5ad3a08d2007": {
+    "first_seen": "2026-12-04T04:38:00.600033+00:00",
+    "company": "Weekday",
+    "title": "Australian Tax Accountant",
+    "baseline": false
   }
 }
