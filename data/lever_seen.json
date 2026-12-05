@@ -21422,5 +21422,71 @@
     "company": "Weekday",
     "title": "Australian Tax Accountant",
     "baseline": false
+  },
+  "veeva:2e597340-e2d9-453a-bab9-fdc6f6ec6632": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Veeva Systems",
+    "title": "Business Consultant - Life Sciences Quality",
+    "baseline": false
+  },
+  "veeva:3d813afe-2c89-4143-814c-40accca1c19c": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Veeva Systems",
+    "title": "Business Consultant - Life Sciences Quality",
+    "baseline": false
+  },
+  "veeva:baf5f5ed-b376-40de-b01b-dd0372d62896": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Veeva Systems",
+    "title": "Business Consultant - Life Sciences Quality",
+    "baseline": false
+  },
+  "veeva:2a0914e5-3873-4794-9e6c-12e722c7cb3e": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Veeva Systems",
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "baseline": false
+  },
+  "brillio-2:700e7d6e-fb7c-44c9-9b0a-e47a0155c17b": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Brillio",
+    "title": "Senior Engineer, Digital Workplaces - R01574598",
+    "baseline": false
+  },
+  "sonatype:2c92fa3f-2422-4b10-90f8-d577110f861d": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Sonatype",
+    "title": "Customer Success Manager - German Speaking",
+    "baseline": false
+  },
+  "valgenesis:77987dd3-3315-4538-82d3-312318e20bde": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "ValGenesis",
+    "title": "AI Architect",
+    "baseline": false
+  },
+  "weekdayworks:76935bb0-c682-479e-9319-3fb7ab01969b": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Weekday",
+    "title": "Creative Strategist",
+    "baseline": false
+  },
+  "weekdayworks:053fd501-5cb6-4628-a445-d7dcf233584d": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Weekday",
+    "title": "Sales Head (Real Estate Mandate)",
+    "baseline": false
+  },
+  "weekdayworks:9c023a82-a96d-4404-a5bf-a57d6c1955e9": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Weekday",
+    "title": "Social & Content Marketing",
+    "baseline": false
+  },
+  "getwingapp:85af3191-4f01-4274-b1d5-4390ddc2324f": {
+    "first_seen": "2026-12-05T12:19:45.539742+00:00",
+    "company": "Wing Assistant",
+    "title": "Engagement and Retention Associate",
+    "baseline": false
   }
 }
