@@ -1,18 +1,18 @@
 {
-  "refreshed_at": "2026-12-07T13:56:01.591107+00:00",
+  "refreshed_at": "2026-12-08T14:43:58.692959+00:00",
   "total_jobs": 11,
-  "existing_recent_jobs": 0,
-  "jooble_new_jobs": 1,
+  "existing_recent_jobs": 5,
+  "jooble_new_jobs": 3,
   "greenhouse_new_jobs": 0,
   "lever_new_jobs": 0,
   "ashby_new_jobs": 0,
-  "adzuna_new_jobs": 10,
+  "adzuna_new_jobs": 8,
   "total_new_jobs": 11,
   "final_source_counts": {
-    "adzuna": 10,
-    "jooble": 1
+    "adzuna": 8,
+    "jooble": 3
   },
-  "jooble_rejected_by_experience": 1,
+  "jooble_rejected_by_experience": 0,
   "max_age_hours": 24,
   "experience_min": 0,
   "experience_max": 2
