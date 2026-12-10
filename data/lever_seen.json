@@ -21902,5 +21902,125 @@
     "company": "Wing Assistant",
     "title": "Strategy & Operations Manager",
     "baseline": false
+  },
+  "lingarogroup:7067ad7f-3661-41b1-ba29-18b5b6633448": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Lingaro",
+    "title": "Adoption and Learning Lead Consultant",
+    "baseline": false
+  },
+  "lingarogroup:b15f1a92-3a2c-4ccd-9c70-44640a9b78d6": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Lingaro",
+    "title": "Senior Change Manager",
+    "baseline": false
+  },
+  "lingarogroup:1e47886c-bc1c-4000-bb21-fcd99ee78e2e": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Lingaro",
+    "title": "Senior DevOps Engineer",
+    "baseline": false
+  },
+  "lingarogroup:582034e7-b476-4abe-9274-8b5ea1c952ac": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Lingaro",
+    "title": "Site Reliability Engineer",
+    "baseline": false
+  },
+  "saviynt:433a1bb1-2266-4892-b2c5-5b1ef2637883": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Saviynt",
+    "title": "Regional Vice President, Field Sales - Canada",
+    "baseline": false
+  },
+  "veeva:a150ad69-9e8c-4e45-8a65-2767bbcd4500": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Veeva Systems",
+    "title": "Consultant - Veeva Safety",
+    "baseline": false
+  },
+  "veeva:116c00b1-44b7-4d98-8f37-ae69fe8d5750": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Veeva Systems",
+    "title": "Data Cloud Account Partner - APAC",
+    "baseline": false
+  },
+  "veeva:3486a198-f2ef-456a-8311-9342098c0550": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Veeva Systems",
+    "title": "Director - Commercial Content & Medical Strategy",
+    "baseline": false
+  },
+  "veeva:a62e403d-782d-41f5-be02-c623a4a4e0d8": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Veeva Systems",
+    "title": "Director - Commercial Content & Medical Strategy",
+    "baseline": false
+  },
+  "veeva:a8838f9d-dbaa-4910-9db2-439aec79d281": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Veeva Systems",
+    "title": "Intern Business Consulting",
+    "baseline": false
+  },
+  "veeva:c7f3663f-b53a-49b8-9e38-ba346b8bfc29": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Consultant - Veeva Safety - Managed Services (Remote)",
+    "baseline": false
+  },
+  "brillio-2:79ab809d-e1ac-4b54-a445-b227741d5a00": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Brillio",
+    "title": "Business Analyst - R01572541",
+    "baseline": false
+  },
+  "brillio-2:73425691-868c-4a4e-b832-59ccf503f180": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Brillio",
+    "title": "Business Analyst - R01572542",
+    "baseline": false
+  },
+  "brillio-2:bbb88d7c-c51d-41c7-b5d6-d5e29a9111e4": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Brillio",
+    "title": "Senior Engineer - R01574753",
+    "baseline": false
+  },
+  "brillio-2:c3577ebb-8179-4c8e-b8e7-08b5e60eeccf": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Brillio",
+    "title": "Senior Lead Engineer - R01574744",
+    "baseline": false
+  },
+  "weekdayworks:58ee6532-7dea-4825-b9fb-624806777c6f": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Weekday",
+    "title": "Lead Data Engineer",
+    "baseline": false
+  },
+  "weekdayworks:bb503885-adec-48d9-8e00-85bdb7db9f16": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Weekday",
+    "title": "Senior AI/ML Engineer",
+    "baseline": false
+  },
+  "weekdayworks:3c7c0e51-58db-4ffe-9272-bf381f688d3d": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Weekday",
+    "title": "Senior Project Manager",
+    "baseline": false
+  },
+  "meesho:e76198e4-cf6f-44c4-94bc-5cddca50ecf2": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Meesho",
+    "title": "Automation Lead Engineer",
+    "baseline": false
+  },
+  "meesho:b7a70580-e63c-4ea2-a6eb-d3a7053a86a6": {
+    "first_seen": "2026-12-10T18:39:02.157873+00:00",
+    "company": "Meesho",
+    "title": "Product Manager II - Voice AI",
+    "baseline": false
   }
 }
