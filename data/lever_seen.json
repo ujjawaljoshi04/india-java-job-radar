@@ -22022,5 +22022,101 @@
     "company": "Meesho",
     "title": "Product Manager II - Voice AI",
     "baseline": false
+  },
+  "lingarogroup:b10f3fcf-e4e0-4ded-b4f1-3f985ad498ec": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Lingaro",
+    "title": "Junior Business Analyst",
+    "baseline": false
+  },
+  "veeva:aa44dbdb-8aad-401f-9592-18ba2388bb72": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Veeva Systems",
+    "title": "Assistant Coordinator",
+    "baseline": false
+  },
+  "veeva:8eda9fb2-5aa0-42a9-b483-807aed6e3066": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Veeva Systems",
+    "title": "Customer Support Associate / Specialist - Global Service Centre (Japanese Speaking)",
+    "baseline": false
+  },
+  "veeva:64068e50-c041-4df0-af43-b1cab4835665": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Veeva Systems",
+    "title": "Vice President/Director - Quality Strategy - CPG",
+    "baseline": false
+  },
+  "veeva:ad9cf4ea-31e0-4cac-82d4-cc84ef8c3993": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Veeva Systems",
+    "title": "Vice President/Director - Quality Strategy - CPG",
+    "baseline": false
+  },
+  "brillio-2:50a5e850-547a-49e4-8b15-073bf7a913f6": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Brillio",
+    "title": "Associate Manager, Finance - R01574807",
+    "baseline": false
+  },
+  "brillio-2:724b3439-626f-425b-91e4-3f5db03cf739": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Brillio",
+    "title": "Lead Engineer - R01574792",
+    "baseline": false
+  },
+  "brillio-2:108d8360-4687-4721-83d4-018464ec42f4": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Brillio",
+    "title": "Sigma BI Specialist - R01574504",
+    "baseline": false
+  },
+  "brillio-2:838ed6e3-532d-4871-bcf9-a15313cede99": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Brillio",
+    "title": "ThoughtSpot Developer - R01574048",
+    "baseline": false
+  },
+  "acceldata:ab151107-f5b2-4ec1-b608-33de9c8fb329": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Acceldata",
+    "title": "VP of Enterprise Sales - North America",
+    "baseline": false
+  },
+  "weekdayworks:67257d5d-9c4d-4e76-9784-52d35038e5c4": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Weekday",
+    "title": "Business Head Semiconductor",
+    "baseline": false
+  },
+  "weekdayworks:70f0b0ab-a64a-419a-9daa-76b62fce9d8d": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Weekday",
+    "title": "Front Desk Executive",
+    "baseline": false
+  },
+  "wmg:61333341-1b2f-47bf-9234-8c431f3b145c": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Warner Music Group",
+    "title": "Senior Software Engineer,  Financial Operations Engineering",
+    "baseline": false
+  },
+  "wmg:88231aa5-f8c4-4827-9dc7-330be69591d3": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Warner Music Group",
+    "title": "Software Engineer,  Financial Operations Engineering",
+    "baseline": false
+  },
+  "wmg:a3bd799d-f10b-43b1-99c7-c05c449283b6": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Warner Music Group",
+    "title": "Technical Support Engineer",
+    "baseline": false
+  },
+  "getwingapp:886316d7-5d73-4079-b9e0-b1953ad46b81": {
+    "first_seen": "2026-12-11T19:54:37.275478+00:00",
+    "company": "Wing Assistant",
+    "title": "Client Experience Manager",
+    "baseline": false
   }
 }
