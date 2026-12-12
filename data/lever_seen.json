@@ -22118,5 +22118,53 @@
     "company": "Wing Assistant",
     "title": "Client Experience Manager",
     "baseline": false
+  },
+  "hevodata:ac0280cd-321a-427f-b83a-f9827d6d415d": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Hevo Data",
+    "title": "Director of Engineering, Agentic Connectors",
+    "baseline": false
+  },
+  "veeva:48c16e47-b7b6-4ce0-9f53-9023d471defe": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
+  },
+  "veeva:58d761c5-a879-41b9-bb80-b499fcdee304": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
+  },
+  "veeva:788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
+  },
+  "veeva:a4dfe0a4-c2ef-419e-8e31-45410743ce9d": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
+  },
+  "veeva:cba5ee70-2c9c-47d3-9604-0fefe7d557b1": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
+  },
+  "veeva:eded1e7d-9007-422e-9d0c-95642771db38": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
+  },
+  "veeva:fe7921e2-83a4-45ea-a217-68958446d4b8": {
+    "first_seen": "2026-12-12T18:38:55.884770+00:00",
+    "company": "Veeva Systems",
+    "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
+    "baseline": false
   }
 }
