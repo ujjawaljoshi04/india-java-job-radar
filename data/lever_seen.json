@@ -22166,5 +22166,17 @@
     "company": "Veeva Systems",
     "title": "Associate Consultant - Agentic CRM Implementation (Entry-Level)",
     "baseline": false
+  },
+  "bazaarvoice:27adb9d7-731f-4eed-9bd0-f66cc9b8bdae": {
+    "first_seen": "2026-12-13T18:06:42.773765+00:00",
+    "company": "Bazaarvoice",
+    "title": "Sales Development Representative",
+    "baseline": false
+  },
+  "bazaarvoice:9ee763cf-9ab2-4dc7-91a1-9be9077f1ae1": {
+    "first_seen": "2026-12-13T18:06:42.773765+00:00",
+    "company": "Bazaarvoice",
+    "title": "Sales Development Representative (German Speaking)",
+    "baseline": false
   }
 }
