@@ -22178,5 +22178,71 @@
     "company": "Bazaarvoice",
     "title": "Sales Development Representative (German Speaking)",
     "baseline": false
+  },
+  "veeva:6b5bd4a8-d7b1-4366-8a84-aae66b93875e": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Veeva Systems",
+    "title": "Engagement Manager - Business Consulting China",
+    "baseline": false
+  },
+  "brillio-2:2d964185-95c8-4839-a7e0-9ccf7f689619": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Brillio",
+    "title": "Chief of Staff",
+    "baseline": false
+  },
+  "everbridge:2909f4d5-06d7-4b39-8383-a9fb217c9f78": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Everbridge",
+    "title": "Senior Account Executive",
+    "baseline": false
+  },
+  "weekdayworks:9d840f00-18e1-4a20-9467-8be22dc8ada6": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "Enterprise Sales Manager",
+    "baseline": false
+  },
+  "weekdayworks:cb1aeb9d-4b12-440e-baf6-026d9f63a25a": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "General Manager Business Development",
+    "baseline": false
+  },
+  "weekdayworks:706feabd-8777-413a-811d-2d0b9a6f0ef7": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "Head Branding Marketing Communications",
+    "baseline": false
+  },
+  "weekdayworks:6f5a4420-2868-4ed9-892c-b28dcf0ea174": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "Head Fundraising",
+    "baseline": false
+  },
+  "weekdayworks:fdbff020-4d19-4629-9ead-14f01de97df9": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "Head of Billing and Order Management",
+    "baseline": false
+  },
+  "weekdayworks:9dde94c1-acdd-4f91-944c-33772fa7a25e": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "Presales Head",
+    "baseline": false
+  },
+  "weekdayworks:3b08fd76-6052-405f-bdd3-30b3f85f11ee": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Weekday",
+    "title": "Supply Chain Analyst-Fulfilment",
+    "baseline": false
+  },
+  "meesho:0770ebb0-71ea-41a4-bbb4-863524e11255": {
+    "first_seen": "2026-12-14T19:45:59.559787+00:00",
+    "company": "Meesho",
+    "title": "Manager / Senior Manager : HRBP",
+    "baseline": false
   }
 }
