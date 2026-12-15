@@ -22244,5 +22244,101 @@
     "company": "Meesho",
     "title": "Manager / Senior Manager : HRBP",
     "baseline": false
+  },
+  "lingarogroup:909a760b-d293-4e27-8646-4d95356ad153": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Lingaro",
+    "title": "Partner Marketing Specialist",
+    "baseline": false
+  },
+  "azul:078b1ed4-beee-4976-9b2f-81ddff48d92c": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Azul",
+    "title": "Business Development Representative (BDR)",
+    "baseline": false
+  },
+  "azul:4d12d42a-3543-435c-96ea-413984ef3ab4": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Azul",
+    "title": "Business Development Team Lead (player-coach)",
+    "baseline": false
+  },
+  "saviynt:925d1f1f-3d7f-4e10-90b1-6defecdd693d": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Saviynt",
+    "title": "Director, Technical Program Management",
+    "baseline": false
+  },
+  "veeva:161a7400-5f08-4589-a34c-7cfb33d99054": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Veeva Systems",
+    "title": "Director of Marketing - Clinical Data",
+    "baseline": false
+  },
+  "veeva:205c7f9b-e593-4480-99b6-305189a7aa4c": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Veeva Systems",
+    "title": "Director of Marketing - Clinical Data",
+    "baseline": false
+  },
+  "veeva:f2515759-c0ce-4390-a209-51e4dc102616": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Veeva Systems",
+    "title": "Director of Marketing - Clinical Data",
+    "baseline": false
+  },
+  "veeva:b654caec-9d08-40fb-bf19-105d79b596b7": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Veeva Systems",
+    "title": "Technical Support Manager - Clinical Research Sites",
+    "baseline": false
+  },
+  "everbridge:ec20f0db-e1f1-482a-8b82-09d199eea54b": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Everbridge",
+    "title": "Strategic Account Executive, Major Accounts",
+    "baseline": false
+  },
+  "weekdayworks:8b6f58b9-aff6-4117-af50-506677029cbf": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Weekday",
+    "title": "AGM Design",
+    "baseline": false
+  },
+  "weekdayworks:36887fe0-f706-400a-9f89-4e1ec9cd7206": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Weekday",
+    "title": "Performance Marketing Manager",
+    "baseline": false
+  },
+  "weekdayworks:a1e255e9-0dd4-4d57-96e8-0b3e9ffa8067": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Weekday",
+    "title": "Power BI developer",
+    "baseline": false
+  },
+  "weekdayworks:bf4bc682-1db7-41c4-8ba7-87c1373d335c": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Weekday",
+    "title": "Senior Creator - Performance Ads",
+    "baseline": false
+  },
+  "weekdayworks:6c043339-8d5d-4807-abeb-133e1a3db2ef": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Weekday",
+    "title": "Service Engineer",
+    "baseline": false
+  },
+  "weekdayworks:9d688ad1-9b46-4f9b-a5d4-738ab7e9b8a6": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Weekday",
+    "title": "UI UX Designer",
+    "baseline": false
+  },
+  "meesho:3b8f325c-fbb1-450e-9d77-7164707965ba": {
+    "first_seen": "2026-12-15T23:32:33.659479+00:00",
+    "company": "Meesho",
+    "title": "Senior Associate - Seller Management (Kirana Club)",
+    "baseline": false
   }
 }
