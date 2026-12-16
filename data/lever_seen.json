@@ -22340,5 +22340,41 @@
     "company": "Meesho",
     "title": "Senior Associate - Seller Management (Kirana Club)",
     "baseline": false
+  },
+  "saviynt:b51edab9-a76f-4502-aa8f-a408678780d7": {
+    "first_seen": "2026-12-16T14:40:06.505279+00:00",
+    "company": "Saviynt",
+    "title": "Senior Sales Engineer - Atlanta, GA",
+    "baseline": false
+  },
+  "saviynt:4603c397-45b5-40a7-b8ce-904a0f958220": {
+    "first_seen": "2026-12-16T14:40:06.505279+00:00",
+    "company": "Saviynt",
+    "title": "Senior Sales Engineer - Ohio",
+    "baseline": false
+  },
+  "saviynt:70854a37-4cf1-4fe9-ba12-6f2c49fe3513": {
+    "first_seen": "2026-12-16T14:40:06.505279+00:00",
+    "company": "Saviynt",
+    "title": "Strategic Regional Account Director - Indonesia/SEA",
+    "baseline": false
+  },
+  "brillio-2:f9e1d82c-2fef-4a37-a8c1-a093d2160db7": {
+    "first_seen": "2026-12-16T14:40:06.505279+00:00",
+    "company": "Brillio",
+    "title": "Senior Lead Quality Engineer - R01574479",
+    "baseline": false
+  },
+  "weekdayworks:fbdf0bd1-c2a3-4c0f-9858-34f8d9dcae58": {
+    "first_seen": "2026-12-16T14:40:06.505279+00:00",
+    "company": "Weekday",
+    "title": "GM - Project Commercial",
+    "baseline": false
+  },
+  "meesho:50cc1796-0481-4067-a569-239298e67907": {
+    "first_seen": "2026-12-16T14:40:06.505279+00:00",
+    "company": "Meesho",
+    "title": "Assistant Manager - Control Tower",
+    "baseline": false
   }
 }
