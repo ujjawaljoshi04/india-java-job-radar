@@ -22376,5 +22376,77 @@
     "company": "Meesho",
     "title": "Assistant Manager - Control Tower",
     "baseline": false
+  },
+  "saviynt:d32e7f47-da68-47f2-b2d7-98e7cf0d1dec": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Saviynt",
+    "title": "Sr. Sales Enablement Manager",
+    "baseline": false
+  },
+  "saviynt:968400bd-d987-44fb-b771-a5f6655bef0f": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Saviynt",
+    "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+    "baseline": false
+  },
+  "veeva:a151dff4-e6dd-47fc-ace8-43b56bec2040": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Software Engineer",
+    "baseline": false
+  },
+  "brillio-2:b986f610-4656-42cd-a9b5-1c49bcc17e00": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Brillio",
+    "title": "Senior Engineer, Network - R01574673",
+    "baseline": false
+  },
+  "brillio-2:f6331feb-3ac2-4370-a084-05ca1258510b": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01575033",
+    "baseline": false
+  },
+  "sonatype:5a6015a1-1daa-47f2-bffa-0a20c8032b27": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Sonatype",
+    "title": "Staff Info Sec AI Researcher",
+    "baseline": false
+  },
+  "bazaarvoice:fd653c51-2823-4f48-9060-bd8cd5c0d385": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Bazaarvoice",
+    "title": "Digital CSM",
+    "baseline": false
+  },
+  "weekdayworks:236a36fb-0622-43f1-9f89-4df5d2b396c2": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Weekday",
+    "title": "Manager - Business Development",
+    "baseline": false
+  },
+  "weekdayworks:080ac463-e554-4964-b686-c28aae4d19ad": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Weekday",
+    "title": "Senior Mechanical Design Engineer",
+    "baseline": false
+  },
+  "weekdayworks:31854f0e-49cd-4b25-808f-54ddf7f6e9b4": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Weekday",
+    "title": "Senior SAP ATTP Developer",
+    "baseline": false
+  },
+  "meesho:53005159-4003-4df0-b8ae-9b4455eaf41f": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Meesho",
+    "title": "Product Manager I",
+    "baseline": false
+  },
+  "meesho:e184b67a-5aad-4a55-b27d-9d9c1ee4f83b": {
+    "first_seen": "2026-12-17T10:13:17.748277+00:00",
+    "company": "Meesho",
+    "title": "Product Manager II",
+    "baseline": false
   }
 }
