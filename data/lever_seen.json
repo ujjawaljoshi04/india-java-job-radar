@@ -22448,5 +22448,95 @@
     "company": "Meesho",
     "title": "Product Manager II",
     "baseline": false
+  },
+  "zimperium:221152b6-6fbe-4576-983d-3bd4abd80c61": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Zimperium",
+    "title": "Regional Account Manager - Central (Technical/Cybersecurity)",
+    "baseline": false
+  },
+  "hevodata:3d380ee9-dc7e-4b84-ab18-6558eafd3f45": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Hevo Data",
+    "title": "Platform Engineer III",
+    "baseline": false
+  },
+  "hevodata:77fcac7b-da15-44a5-809f-48e78100e3e6": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Hevo Data",
+    "title": "Platform Engineer IV",
+    "baseline": false
+  },
+  "veeva:4dbeef8d-1eab-459c-8006-6cf7d7576193": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Veeva Systems",
+    "title": "Junior Tech Consultant - Graduate Program",
+    "baseline": false
+  },
+  "veeva:6ca3c453-73c4-479a-ae5b-ecd101c77c58": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Veeva Systems",
+    "title": "SMB Sales Director Commercial - Southern EU",
+    "baseline": false
+  },
+  "veeva:a40d315c-1e81-430b-bd82-d9eac41cce04": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Veeva Systems",
+    "title": "SMB Sales Director Commercial - Southern EU",
+    "baseline": false
+  },
+  "veeva:a65d722c-6202-45a9-821f-7e3b214eb3e2": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Veeva Systems",
+    "title": "SMB Sales Director Commercial - Southern EU",
+    "baseline": false
+  },
+  "brillio-2:1382c77a-8f62-4c13-b905-4a0fcf4ed39c": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Brillio",
+    "title": "Senior Engineer - R01573141",
+    "baseline": false
+  },
+  "brillio-2:26dfd009-de9c-49a7-9c3e-9fdd0d58efd4": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Brillio",
+    "title": "Senior Lead Engineer - R01574915",
+    "baseline": false
+  },
+  "brillio-2:c9cfd1b4-d3ee-40fc-87e3-8b1086145278": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Brillio",
+    "title": "Senior Lead Engineer - R01574916",
+    "baseline": false
+  },
+  "brillio-2:d0f795a3-7832-411b-8de7-cfc4dcafc065": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Brillio",
+    "title": "Webflow  CMS Architect - R01574442",
+    "baseline": false
+  },
+  "everbridge:4bf64755-3f14-41c7-bc68-6b17a6b5bd76": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Everbridge",
+    "title": "Account Manager",
+    "baseline": false
+  },
+  "meesho:304e4b71-20d4-4dc1-ada3-42704198be95": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Meesho",
+    "title": "Senior Manager Control Tower",
+    "baseline": false
+  },
+  "wmg:7212c1cf-204d-436a-b46c-b13b08140503": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Warner Music Group",
+    "title": "Senior Backend Engineer, Tech Royalties",
+    "baseline": false
+  },
+  "wmg:f819ea15-1718-45b4-9541-2ab686e874b8": {
+    "first_seen": "2026-12-18T09:54:12.442053+00:00",
+    "company": "Warner Music Group",
+    "title": "Staff Engineer, Tech Royalties",
+    "baseline": false
   }
 }
