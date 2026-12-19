@@ -22538,5 +22538,209 @@
     "company": "Warner Music Group",
     "title": "Staff Engineer, Tech Royalties",
     "baseline": false
+  },
+  "lingarogroup:31d3f363-5e6a-4dd7-baf5-f4ff10043a18": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Lingaro",
+    "title": "Senior Business Analyst",
+    "baseline": false
+  },
+  "lingarogroup:4bc3e8d1-51d9-4d44-907f-71b01df2b075": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Lingaro",
+    "title": "Senior Change Manager",
+    "baseline": false
+  },
+  "lingarogroup:f9536fae-8d29-4468-985b-caaf42034c7e": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Lingaro",
+    "title": "Service Level Manager",
+    "baseline": false
+  },
+  "saviynt:a0dacb84-a101-4489-8de0-16f484e2d509": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Saviynt",
+    "title": "Global HR Compliance Manager",
+    "baseline": false
+  },
+  "saviynt:f39a255f-6868-435a-a74f-ab893ca97c83": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Saviynt",
+    "title": "Senior Customer Success Manager - DACH",
+    "baseline": false
+  },
+  "veeva:218d7689-396d-4254-acbd-2de4d8ab8ffc": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Veeva Systems",
+    "title": "Product Manager - Veeva QMS - AI",
+    "baseline": false
+  },
+  "veeva:47fef7c0-a70f-42d4-af60-2c6af1e588b3": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Veeva Systems",
+    "title": "Product Manager - Veeva QMS - AI",
+    "baseline": false
+  },
+  "veeva:b0151ba8-dcf8-4d8d-a396-53386f2eac31": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Veeva Systems",
+    "title": "Product Manager - Veeva QMS - AI",
+    "baseline": false
+  },
+  "brillio-2:25954990-4d94-4844-afc7-3625c26e61bc": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Brillio",
+    "title": "Data Specialist - R01575238",
+    "baseline": false
+  },
+  "brillio-2:b68184ae-b806-486f-a3a3-d16247ba6df4": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Brillio",
+    "title": "Senior Lead Engineer - R01575162",
+    "baseline": false
+  },
+  "sonatype:ecfe8911-1c02-4ec1-bc3d-e1d639bae43a": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Sonatype",
+    "title": "Associate Customer Success Manager",
+    "baseline": false
+  },
+  "sonatype:adf9ad06-cff7-495b-8a13-b48a3a543e09": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Sonatype",
+    "title": "Customer Success Manager",
+    "baseline": false
+  },
+  "bazaarvoice:d5b880ca-118f-4648-b4f9-a08233c19568": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Bazaarvoice",
+    "title": "Senior Product Marketing Manager (AI Innovation)",
+    "baseline": false
+  },
+  "weekdayworks:2bf88a84-8e42-4ac9-b461-96cae893efc3": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Weekday",
+    "title": "Australian Tax Accountant",
+    "baseline": false
+  },
+  "weekdayworks:953af566-4c24-4348-9595-0eb2b6b3c7df": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Weekday",
+    "title": "Data Scientist",
+    "baseline": false
+  },
+  "weekdayworks:f50427a9-2a82-4ad0-9ae4-ee827edcf6f3": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Weekday",
+    "title": "Fundraising & Communications Senior Manager",
+    "baseline": false
+  },
+  "weekdayworks:8b3ae4e1-4577-4b57-80cb-26673911c2d3": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Weekday",
+    "title": "Graphic Designer",
+    "baseline": false
+  },
+  "weekdayworks:7872b069-9083-459c-898b-ac390424ac72": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Weekday",
+    "title": "Interior Designer",
+    "baseline": false
+  },
+  "weekdayworks:7c04655c-34ea-4288-9db2-eb3251bd9250": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Weekday",
+    "title": "Senior Manager Business Analysis Product Owner",
+    "baseline": false
+  },
+  "getwingapp:2ee410a1-32da-4492-a6bc-2781d2aa4d79": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "B2B Sales Development Representative (Hardware/Engineering Sales) Part-time | 21477",
+    "baseline": false
+  },
+  "getwingapp:259fe333-2dc8-4661-8a99-4d43e60562cf": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Founding Lead, Client Onboarding & Implementation",
+    "baseline": false
+  },
+  "getwingapp:488931c1-1936-4768-ae65-cc49032f440d": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Founding Lead, Client Onboarding & Implementation",
+    "baseline": false
+  },
+  "getwingapp:4a6fb141-b690-4da1-ba85-62d1fbaa0b2c": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Founding Lead, Client Onboarding & Implementation",
+    "baseline": false
+  },
+  "getwingapp:7ca07a0f-95db-4a9a-9817-3b8facc047fc": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Founding Lead, Client Onboarding & Implementation",
+    "baseline": false
+  },
+  "getwingapp:b818d0da-0c59-4953-a12e-b2d574667876": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Founding Lead, Client Onboarding & Implementation",
+    "baseline": false
+  },
+  "getwingapp:605a06e6-0c6a-415c-995d-5d0d79ca32c2": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Head of Customer Strategy & Experience",
+    "baseline": false
+  },
+  "getwingapp:20968602-20d2-41a9-8d9f-e81148664fbd": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:2728d1c0-27af-40de-bb63-9bf21b99fe43": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:37ef50d8-ebbd-4c59-9e77-a502fdcc4e69": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:4ef6bdb9-e090-493d-8ea3-1b71b1eaa32f": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:7a29edac-61ee-45a3-ba71-201b0d38f94b": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:c2c8f7f5-e94d-457e-848d-7c50f2c01d68": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:f14e19c0-0d13-48a0-89dc-f8a4bc6f4111": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
+  },
+  "getwingapp:fc35762f-cf84-406d-9463-f7bfe94f90c6": {
+    "first_seen": "2026-12-19T09:29:04.574442+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "baseline": false
   }
 }
