@@ -22922,5 +22922,59 @@
     "company": "Weekday",
     "title": "Senior AI Engineer/Tech Lead",
     "baseline": false
+  },
+  "lingarogroup:39e8fd11-da88-4ac2-b793-6a7d1576fc5a": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Lingaro",
+    "title": "Data Architect/Data Product Owner",
+    "baseline": false
+  },
+  "brillio-2:0e9afd8a-c41f-4959-8504-09fba8f6d628": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Brillio",
+    "title": "Senior Tech Specialist, Automation Solutions - R01575421",
+    "baseline": false
+  },
+  "brillio-2:a551d8cb-0831-43f8-9d56-6db1a93718a5": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Brillio",
+    "title": "Senior Tech Specialist, Network - R01575422",
+    "baseline": false
+  },
+  "weekdayworks:50d37d43-c70d-4e52-936c-d726377b9d48": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Weekday",
+    "title": "Director of Engineering",
+    "baseline": false
+  },
+  "weekdayworks:5fc56ddd-a462-4ab4-a678-80e372d4d262": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Weekday",
+    "title": "Lead Business Analyst",
+    "baseline": false
+  },
+  "weekdayworks:69a92d79-3e07-46ca-90ca-7c118f052b71": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Weekday",
+    "title": "Lead Data Scientist",
+    "baseline": false
+  },
+  "meesho:9205b29b-1f94-46b9-93b9-585cb0aebcd9": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Meesho",
+    "title": "Product Manager II - Ranking",
+    "baseline": false
+  },
+  "getwingapp:93ec06ad-38c0-453c-b749-11354fb3bf36": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Wing Assistant",
+    "title": "Customer Success Manager",
+    "baseline": false
+  },
+  "getwingapp:edb55d5b-7d19-4cd2-a3eb-fc74ecd5e86d": {
+    "first_seen": "2026-12-23T10:34:34.575091+00:00",
+    "company": "Wing Assistant",
+    "title": "Customer Success Manager",
+    "baseline": false
   }
 }
