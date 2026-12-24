@@ -22976,5 +22976,191 @@
     "company": "Wing Assistant",
     "title": "Customer Success Manager",
     "baseline": false
+  },
+  "saviynt:a654e470-2de4-4c1f-a6dc-df94d8ed9379": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Saviynt",
+    "title": "Senior Director, Product Management - Foundation Services",
+    "baseline": false
+  },
+  "veeva:b835fc43-822e-4f0b-9712-06ed43f5c0ee": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Account Partner",
+    "baseline": false
+  },
+  "veeva:8d872013-e846-44a6-81cc-7a23fa46869e": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Analyst - Sales Support",
+    "baseline": false
+  },
+  "veeva:c4f2823c-4ad8-4784-b7c8-43d8db6d01d2": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Analyst - Sales Support",
+    "baseline": false
+  },
+  "veeva:d2a7e2ce-9626-4e2d-98ba-a23ecd332653": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Analyst - Sales Support",
+    "baseline": false
+  },
+  "veeva:5926d3ed-c24b-41ce-a918-2df4759dc7f2": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Content Partner Manager",
+    "baseline": false
+  },
+  "veeva:42ddf0a3-5699-4832-89e7-d199cdb3f0d5": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Customer Support Associate / Specialist - Global Service Centre",
+    "baseline": false
+  },
+  "veeva:d3e8dbc3-3c46-4f09-a82b-f4c8d726c607": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "RTSM Biostatistician",
+    "baseline": false
+  },
+  "veeva:c237dcf2-c39a-41a4-b3fd-c4604a613a8d": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Manager / Associate Director - Regulatory Strategy EU",
+    "baseline": false
+  },
+  "veeva:e490bda2-1c6b-46c6-b3f9-9c960d7c42b1": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Manager / Associate Director - Regulatory Strategy EU",
+    "baseline": false
+  },
+  "veeva:f3797225-261c-4c05-afb6-9c8845b56b8b": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Senior Manager / Associate Director - Regulatory Strategy EU",
+    "baseline": false
+  },
+  "veeva:82faab57-2750-4c8a-be39-50bc58a6b51b": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+    "baseline": false
+  },
+  "veeva:c43cad70-834c-4f2b-aa0a-a3949c682df2": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+    "baseline": false
+  },
+  "veeva:f86015bc-18f6-4081-8245-96b16c3f7e83": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Veeva Systems",
+    "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+    "baseline": false
+  },
+  "brillio-2:bf650bfa-58d1-42f2-b7b6-256edbd9e295": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Associate Data Engineer - R01575048",
+    "baseline": false
+  },
+  "brillio-2:4f88deae-5e8a-47cb-8220-0412c1e5ed46": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Principal Data Engineer - R01575329",
+    "baseline": false
+  },
+  "brillio-2:a5b17979-0b8e-437e-b2fa-f7e3d46e4c64": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Scrum Master - R01575050",
+    "baseline": false
+  },
+  "brillio-2:99fcaaa7-2171-4ddb-bed7-fcaf5cdf8c8c": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Senior Architect, Network - R01575088",
+    "baseline": false
+  },
+  "brillio-2:0326b318-bbf8-467f-8e7f-8b4c42bc4466": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Senior Data Specialist - R01575328",
+    "baseline": false
+  },
+  "brillio-2:317c24fe-1716-4456-af58-2cf84f870a13": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01575403",
+    "baseline": false
+  },
+  "brillio-2:6ceab620-f17f-422f-bcc7-f85df4ab15e2": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01575404",
+    "baseline": false
+  },
+  "brillio-2:8e984e6c-6aef-4d9d-8147-3613a608a715": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Brillio",
+    "title": "Senior Software Development Lead - R01575599",
+    "baseline": false
+  },
+  "sonatype:13c2b46e-f864-4701-a39f-4e0d0bc12296": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Sonatype",
+    "title": "Senior Sales Operations Analyst",
+    "baseline": false
+  },
+  "everbridge:b71742f6-9299-497e-a47b-2c8cf43e642e": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Everbridge",
+    "title": "Business Development Representative",
+    "baseline": false
+  },
+  "everbridge:6733dab1-14a6-4236-9ca6-472d27a1ec2f": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Everbridge",
+    "title": "Technical Project Manager (Romandy, Switzerland)",
+    "baseline": false
+  },
+  "everbridge:609e4881-475a-42bd-be9b-32b7ac573dfd": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Everbridge",
+    "title": "Technical Support Engineer",
+    "baseline": false
+  },
+  "weekdayworks:e0065ed5-9bc9-4233-8969-1fba2fd35312": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Weekday",
+    "title": "Dialogflow CX Developer",
+    "baseline": false
+  },
+  "weekdayworks:b303f90b-68e9-40ea-9ebb-6e6bbbe9f944": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Weekday",
+    "title": "Finance Controller",
+    "baseline": false
+  },
+  "weekdayworks:172e849c-2409-4b0c-9f72-44ae4fd18d6a": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Weekday",
+    "title": "Head of Finance",
+    "baseline": false
+  },
+  "weekdayworks:121bc7ba-ed31-4a43-993e-5fd4b968adfb": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Weekday",
+    "title": "Inside Sales Representative",
+    "baseline": false
+  },
+  "meesho:e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a": {
+    "first_seen": "2026-12-24T10:44:57.458089+00:00",
+    "company": "Meesho",
+    "title": "Product Manager II - Mall",
+    "baseline": false
   }
 }
