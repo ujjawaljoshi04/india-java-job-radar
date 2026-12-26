@@ -23174,5 +23174,17 @@
     "company": "Weekday",
     "title": "US Tax Reviewer",
     "baseline": false
+  },
+  "bazaarvoice:b16a4abd-5ae9-4db8-ae59-7cbe8d343a50": {
+    "first_seen": "2026-12-26T10:24:33.847386+00:00",
+    "company": "Bazaarvoice",
+    "title": "Sales Development Representative",
+    "baseline": false
+  },
+  "weekdayworks:45ae5b7a-776c-4d95-95cb-466ea050d221": {
+    "first_seen": "2026-12-26T10:24:33.847386+00:00",
+    "company": "Weekday",
+    "title": "Talent Operations Associate (Intern)",
+    "baseline": false
   }
 }
