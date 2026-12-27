@@ -1,5 +1,53 @@
 [
   {
+    "title": "Software Developer",
+    "company": "Site4Placements",
+    "location": "Pune, Maharashtra",
+    "experience": "Fresher",
+    "updated": "2026-12-27T15:21:24Z",
+    "source": "adzuna",
+    "apply_link": "https://www.adzuna.in/details/6022626629?utm_medium=api&utm_source=abddb2de",
+    "snippet": "WE ARE HIRING – SOFTWARE DEVELOPERS! Are you a Fresher looking to kick-start your career in IT? We have exciting opportunities available in Pune! Open Positions: Java Developer Python Developer .NET Developer SQL Developer QA Developer Salesforce Developer Location: Pune Experience: Fresher Send Your CV: hr@asjtransgloballlp.com Contact: 8446141675 Don’t miss this opportunity to start your IT career! Apply Now & Join Our Team! Hiring Freshers SoftwareDeveloper JavaDeveloper PythonDeveloper DotN…",
+    "adzuna_id": "6022626629",
+    "date_basis": "created"
+  },
+  {
+    "title": "Full Stack Engineer",
+    "company": "Accenture",
+    "location": "India",
+    "experience": "Not specified",
+    "updated": "2026-12-26T22:22:48Z",
+    "source": "adzuna",
+    "apply_link": "https://www.adzuna.in/details/6021958914?utm_medium=api&utm_source=abddb2de",
+    "snippet": "Project Role : Full Stack Engineer Project Role Description : Responsible for developing and/or engineering the end-to-end features of a system, from user experience to backend code. Use development skills to deliver innovative solutions that help our clients improve the services they provide. Leverage new technologies that can be applied to solve challenging business problems with a cloud first and agile mindset. Must have skills : Java Full Stack Development Good to have skills : NA Minimum 3…",
+    "adzuna_id": "6021958914",
+    "date_basis": "created"
+  },
+  {
+    "title": "Java Fullstack Developer",
+    "company": "trackmind",
+    "location": "Hyderabad",
+    "experience": "Not specified",
+    "updated": "2026-12-26T18:36:24.7401737+00:00",
+    "source": "jooble",
+    "original_source": "jobs.lever.co",
+    "apply_link": "https://in.jooble.org/jdp/5938197356105233101",
+    "snippet": " We are seeking a skilled Full Stack <b>Developer </b>with hands-on experience in React, <b>Java,</b> Spring Boot, and Microservices, along with exposure to AWS Cloud services and Generative AI technologies. \r\n",
+    "date_basis": "updated"
+  },
+  {
+    "title": "Staff Software Development Engineer - Java/Go  Distributed Systems",
+    "company": "Zscaler",
+    "location": "Bangalore, Karnataka",
+    "experience": "Not specified",
+    "updated": "2026-12-26T13:00:55Z",
+    "source": "adzuna",
+    "apply_link": "https://www.adzuna.in/details/6021618851?utm_medium=api&utm_source=abddb2de",
+    "snippet": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200 public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world's largest in-line cloud security platform. We believe t…",
+    "adzuna_id": "6021618851",
+    "date_basis": "created"
+  },
+  {
     "title": "Technology Consultant - Java Full Stack Developer",
     "company": "NTT America, Inc.",
     "location": "India",
@@ -9,6 +57,18 @@
     "apply_link": "https://www.adzuna.in/details/6021618331?utm_medium=api&utm_source=abddb2de",
     "snippet": "Req ID: -398298- NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us. If you want to be part of an inclusive, adaptable, and forward-thinking organization, apply now. We are currently seeking a Technology Consultant - Java Full Stack Developer to join our team in Mumbai, Mah?r?shtra (IN-MH), India (IN). The difference you'll make The Industry Consulting job family provides specialized advisory and solution delivery services tailored to specific i…",
     "adzuna_id": "6021618331",
+    "date_basis": "created"
+  },
+  {
+    "title": "Java Full stack Developer",
+    "company": "Citigroup",
+    "location": "Chennai, Tamil Nadu",
+    "experience": "Not specified",
+    "updated": "2026-12-26T12:57:29Z",
+    "source": "adzuna",
+    "apply_link": "https://www.adzuna.in/details/6021616950?utm_medium=api&utm_source=abddb2de",
+    "snippet": "(copy below to workday job description field) As an Applications Development Analyst at Citi, you will design, build, and support application systems that keep core technology platforms running for internal and external users. Working closely with cross-functional technology teams, you will translate business and client needs into practical programming solutions, from system enhancements through testing and security review. This role offers hands-on exposure to applications development projects…",
+    "adzuna_id": "6021616950",
     "date_basis": "created"
   },
   {
@@ -34,137 +94,5 @@
     "apply_link": "https://in.jooble.org/jdp/1823355505563894326",
     "snippet": "&nbsp;...our holistic portfolio of capabilities in consulting, design, <b>engineering,</b> and operations, we help clients realize their boldest ambitions...&nbsp;&nbsp;...For additional information, visit us at \r\n Job Description \r\n <b>Java backend </b>engineers with AI skills Skill combinations expected from...&nbsp;",
     "date_basis": "updated"
-  },
-  {
-    "title": "DX S2R_JAVA Spring boot/Microservices Full Stack_FY27Q4",
-    "company": "Infosys Limited",
-    "location": "Bangalore, Karnataka",
-    "experience": "Not specified",
-    "updated": "2026-12-26T10:00:22Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6021450351?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Key Responsibilities: A day in the life of an Infoscion As part of the Infosys consulting team your primary role would be to get to the heart of customer issues diagnose problem areas design innovative solutions and facilitate deployment resulting in client delight You will develop a proposal by owning parts of the proposal document and by giving inputs in solution design based on areas of expertise You will plan the activities of configuration configure the product as per the design conduct co…",
-    "adzuna_id": "6021450351",
-    "date_basis": "created"
-  },
-  {
-    "title": "Software Engineer (Java Developer) – Chennai",
-    "company": "Sisco Jobs",
-    "location": "Teynampet West, Chennai",
-    "experience": "Not specified",
-    "updated": "2026-12-25T23:08:21Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6021038605?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Sisco Jobs is sourcing applications for a fintech software company opening in Chennai, Tamil Nadu. This is a market-sourced opening; Sisco Jobs markets suitable profiles to the employer. Role: Software Engineer (Java Developer) Location: Chennai, Tamil Nadu Experience: Not specified Salary: Depends Upon Experience Vacancies: not specified Employment type: not specified Key Responsibilities Build and maintain Java applications Develop REST APIs and integrations Write clean, tested code Work with…",
-    "adzuna_id": "6021038605",
-    "date_basis": "created"
-  },
-  {
-    "title": "AI Native Software Engineer",
-    "company": "Accenture",
-    "location": "India",
-    "experience": "2+ years",
-    "updated": "2026-12-25T22:38:49Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020984197?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Project Role : AI Native Software Engineer Project Role Description : Build and ship production-ready software using AI as a core part of the engineering lifecycle. Apply AI-native practices to develop and validate solutions, maintain quality and compliance, and continuously improve how software is built and operated. Must have skills : Java Full Stack Development Good to have skills : NA Minimum 2 year(s) of experience is required Educational Qualification : 15 years full time education Summar…",
-    "adzuna_id": "6020984197",
-    "date_basis": "created"
-  },
-  {
-    "title": "Software Engineer",
-    "company": "RC3",
-    "location": "Delhi, India",
-    "experience": "Not specified",
-    "updated": "2026-12-25T22:33:14Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020975947?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Java developer roles will vary greatly depending on companies and job positions. Here are some typical roles and responsibilities of java developers: Contribute to all stages of software development lifecycle Design, implement and maintain Java-based applications that can be high-volume and low-latency Analyze user requirements to define business objectives Envisioning system features and functionality Define application objectives and functionality Ensure application designs conform with busin…",
-    "adzuna_id": "6020975947",
-    "date_basis": "created"
-  },
-  {
-    "title": "Java Full Stack Developer",
-    "company": "Persistent Systems",
-    "location": "Hyderabad, Telangana",
-    "experience": "Not specified",
-    "updated": "2026-12-25T18:26:49Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020747550?utm_medium=api&utm_source=abddb2de",
-    "snippet": "About Persistent We are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of the…",
-    "adzuna_id": "6020747550",
-    "date_basis": "created"
-  },
-  {
-    "title": "Developer II (Full Stack Java)",
-    "company": "United Airlines",
-    "location": "Bangalore, Karnataka",
-    "experience": "Not specified",
-    "updated": "2026-12-25T12:53:49Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020546276?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Achieving our goals starts with supporting yours. With operations spanning over 50 countries and service to more than 120 international destinations, United invites you to be part of a global network that connects people, cultures, and ideas. As a member of our international team, you will build meaningful connections with diverse teams and customers worldwide, advance your professional growth, and explore new horizons though our extensive international route network and world-class travel priv…",
-    "adzuna_id": "6020546276",
-    "date_basis": "created"
-  },
-  {
-    "title": "Developer II (Full Stack Java)",
-    "company": "United Airlines",
-    "location": "Gurgaon, Haryana",
-    "experience": "Not specified",
-    "updated": "2026-12-25T12:53:49Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020546277?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Achieving our goals starts with supporting yours. With operations spanning over 50 countries and service to more than 120 international destinations, United invites you to be part of a global network that connects people, cultures, and ideas. As a member of our international team, you will build meaningful connections with diverse teams and customers worldwide, advance your professional growth, and explore new horizons though our extensive international route network and world-class travel priv…",
-    "adzuna_id": "6020546277",
-    "date_basis": "created"
-  },
-  {
-    "title": "Full Stack Developer",
-    "company": "Insight Global",
-    "location": "Hyderabad, Telangana",
-    "experience": "Not specified",
-    "updated": "2026-12-25T12:51:54Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020545396?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Job Description Insight Global is looking for Full Stack Java Developers for one of our largest financial clients, sitting onsite five days per week in Hyderabad. They are seeking skilled Full Stack Java resources to support their US Deposits business with a variety of middleware projects. Resources will be responsible for building out a resilient platform as the banking organization moves across Middleware spaces. Responsibilities will include feature development and working towards creating a…",
-    "adzuna_id": "6020545396",
-    "date_basis": "created"
-  },
-  {
-    "title": "Full Stack Java Developer - INTL India",
-    "company": "Insight Global",
-    "location": "Mumbai, Maharashtra",
-    "experience": "Not specified",
-    "updated": "2026-12-25T12:51:54Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020545398?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Job Description Insight Global is looking to add a Full Stack Java Developer to their client's team. This person will be responsible for designing, developing, and maintaining scalable applications across both frontend and backend technologies. They will also be responsible for developing and maintaining user interfaces, backend services, RESTful APIs, and databases while ensuring clean, efficient, and maintainable code. They will implement automated unit and integration tests, troubleshoot and…",
-    "adzuna_id": "6020545398",
-    "date_basis": "created"
-  },
-  {
-    "title": "Agentic Software Engineer",
-    "company": "Cognizant",
-    "location": "Noida, Ghaziabad",
-    "experience": "Not specified",
-    "updated": "2026-12-25T12:50:36Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020544202?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Job Summary Agentic Software Engineer role in a global organization focusing on designing and delivering intelligent enterprise applications using React Js JavaScript Microservices Java Springboot and Java 8. The professional will work in a hybrid model during day shifts building secure and scalable solutions for cards and payments to improve customer experience and operational efficiency. Responsibilities  Design robust front end features using React Js and modern JavaScript to deliver respons…",
-    "adzuna_id": "6020544202",
-    "date_basis": "created"
-  },
-  {
-    "title": "Java Developer",
-    "company": "Citigroup",
-    "location": "Pune, Maharashtra",
-    "experience": "Not specified",
-    "updated": "2026-12-25T12:50:24Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6020544070?utm_medium=api&utm_source=abddb2de",
-    "snippet": "We are looking for hands-on Java Backend senior Developer who is passionate about solving business problems through innovation and engineering practices. The Senior Developer plays a meaningful role in crafting and maintaining the strategic partnership between business needs and technology delivery within the construct of an Agile team. In addition to assigned technical complex tasks, there is also an expectation to contribute to the codebase and deliver solutions against the sprint-level commi…",
-    "adzuna_id": "6020544070",
-    "date_basis": "created"
   }
 ]
