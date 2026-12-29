@@ -1,38 +1,38 @@
 [
   {
-    "title": "Custom Software Engineer (Spring Boot, 2-4 yrs)",
-    "company": "Archer",
-    "location": "Chennai, Tamil Nadu",
-    "experience": "2-4 years",
-    "updated": "2026-12-28T02:31:22Z",
-    "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6022977549?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Archer is collaborating with Accenture to connect them with exceptional professionals for this role. Project Role Custom Software Engineer Project Role Description Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs. Must Have Skills Spring Boot Good To Have Skills NA Minimum 2 Year(s) Of Experience Is Required Educati…",
-    "adzuna_id": "6022977549",
-    "date_basis": "created"
-  },
-  {
-    "title": "Java Back End Developer",
-    "company": "BNP Paribas",
+    "title": "Fullstack Developer (Dot Net)",
+    "company": "Avia Technologies",
     "location": "Bangalore, Karnataka",
     "experience": "Not specified",
-    "updated": "2026-12-27T18:27:21Z",
+    "updated": "2026-12-29T09:55:34Z",
     "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6022755189?utm_medium=api&utm_source=abddb2de",
-    "snippet": "Job Title: Java Back End Developer Department : ATCI Finance and Risk Tribe About Business Line/Function ARVAL TECH CENTER INDIA ATCI serves as Arval’s dedicated IT hub, closely collaborating with the onshore Arval IT teams to implement global technology strategy. It plays a key role in delivering IT solutions across countries while driving execution from India. The center strengthens Arval’s digital transformation by aligning its capabilities with international IT needs. Arval is car renting c…",
-    "adzuna_id": "6022755189",
+    "apply_link": "https://www.adzuna.in/details/6024139475?utm_medium=api&utm_source=abddb2de",
+    "snippet": "Responsibilities Skills Required: Frontend Expertise: Proficiency in at least one major modern framework: React.js, Angular, or Vue.js. UI/UX Styling: Experience with CSS frameworks (e.g., Tailwind CSS, Bootstrap, Material UI) to create responsive and professional interfaces. Backend Proficiency: Strong experience in one or more of the following languages/ecosystems: Python (FastAPI/Django/Flask), .NET (C#), or Java (Spring Boot). Database Management: Expertise in DBMS (SQL such as PostgreSQL/M…",
+    "adzuna_id": "6024139475",
     "date_basis": "created"
   },
   {
-    "title": "Software Developer",
-    "company": "Site4Placements",
-    "location": "Pune, Maharashtra",
+    "title": "Java Developer",
+    "company": "ToolChowk",
+    "location": "India",
     "experience": "Fresher",
-    "updated": "2026-12-27T15:21:24Z",
+    "updated": "2026-12-29T09:55:32Z",
     "source": "adzuna",
-    "apply_link": "https://www.adzuna.in/details/6022626629?utm_medium=api&utm_source=abddb2de",
-    "snippet": "WE ARE HIRING – SOFTWARE DEVELOPERS! Are you a Fresher looking to kick-start your career in IT? We have exciting opportunities available in Pune! Open Positions: Java Developer Python Developer .NET Developer SQL Developer QA Developer Salesforce Developer Location: Pune Experience: Fresher Send Your CV: hr@asjtransgloballlp.com Contact: 8446141675 Don’t miss this opportunity to start your IT career! Apply Now & Join Our Team! Hiring Freshers SoftwareDeveloper JavaDeveloper PythonDeveloper DotN…",
-    "adzuna_id": "6022626629",
+    "apply_link": "https://www.adzuna.in/details/6024139227?utm_medium=api&utm_source=abddb2de",
+    "snippet": "ToolChowk (toolchowk.com) is a website with 980 free online tools for PDFs, images, exams, tax and small business. We are looking for Java developers. Freshers can apply. What you will do: Write and test backend code in Java Build and connect REST APIs Work with a SQL database Fix bugs and explain what you changed What we look for: Good basics: core Java, OOP, collections, exceptions Some practice with Spring Boot and SQL (college or personal projects count) Git, and code you can show us Openin…",
+    "adzuna_id": "6024139227",
     "date_basis": "created"
+  },
+  {
+    "title": "Java Backend Developer (AI)",
+    "company": "SAP",
+    "location": "Bangalore",
+    "experience": "Not specified",
+    "updated": "2026-12-29T00:00:00.0000000",
+    "source": "jooble",
+    "original_source": "jobgodam.com",
+    "apply_link": "https://in.jooble.org/jdp/-4972448181673613956",
+    "snippet": "&nbsp;...SAP is hiring a <b>Java Backend Developer </b>(AI) in Bengaluru. \r\n This role involves building and maintaining AI features using Java backend development skills. You will focus on making these services scalable and reliable. \r\n Level: Mid level \r\n Role: Engineering \r\n Skills mentioned...&nbsp;",
+    "date_basis": "updated"
   }
 ]

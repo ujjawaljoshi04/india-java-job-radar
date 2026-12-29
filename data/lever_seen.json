@@ -23264,5 +23264,83 @@
     "company": "Meesho",
     "title": "Senior Manager- Direct Taxation",
     "baseline": false
+  },
+  "lingarogroup:f2127c00-8dcd-4f91-be8a-781e84dad86f": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Lingaro",
+    "title": "Lead Business Analyst – Freelance",
+    "baseline": false
+  },
+  "lingarogroup:c319e4cc-30bc-4d82-9dce-c2175e739b41": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Lingaro",
+    "title": "Senior Business Analyst - Freelance",
+    "baseline": false
+  },
+  "saviynt:1b00b186-ed10-4cf0-86af-a3adf6fb41da": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Saviynt",
+    "title": "Strategic Account Executive",
+    "baseline": false
+  },
+  "brillio-2:f0baf301-68e6-40d2-87e2-9e56dd208fcc": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Brillio",
+    "title": "Associate Engineer - R01575722",
+    "baseline": false
+  },
+  "brillio-2:e2acc38d-e6ad-49b1-98aa-e976eb805026": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Brillio",
+    "title": "Consultant - R01575749",
+    "baseline": false
+  },
+  "sonatype:84adf4e8-0c1f-4775-94d6-fcfdf7d72577": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Sonatype",
+    "title": "Public Sector Marketing Manager",
+    "baseline": false
+  },
+  "weekdayworks:f157c77b-d38e-4cdc-91f0-c7716af51cf1": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Weekday",
+    "title": "Australian Tax Accountant",
+    "baseline": false
+  },
+  "weekdayworks:e919535d-c958-459e-89a8-5476c8c9026c": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Weekday",
+    "title": "Learning & Development Head",
+    "baseline": false
+  },
+  "weekdayworks:94f824bd-0067-4175-b1fe-52891327e12a": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Weekday",
+    "title": "Production Manager",
+    "baseline": false
+  },
+  "weekdayworks:b634a477-92a4-47a3-9870-17ce16b501ba": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Weekday",
+    "title": "Senior Manager MEL",
+    "baseline": false
+  },
+  "getwingapp:a927aeda-b720-4f46-8077-1b18b53db038": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Wing Assistant",
+    "title": "Customer Success Manager",
+    "baseline": false
+  },
+  "getwingapp:de41693a-9c26-4eba-b15c-ed9ecfc3912a": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Wing Assistant",
+    "title": "Customer Success Manager",
+    "baseline": false
+  },
+  "getwingapp:110c89a6-fe4f-4d2d-aa16-fec55d4d3075": {
+    "first_seen": "2026-12-29T11:24:11.611048+00:00",
+    "company": "Wing Assistant",
+    "title": "US Bookkeeper with IRS -License Enrolled Agent",
+    "baseline": false
   }
 }
