@@ -23456,5 +23456,35 @@
     "company": "Wing Assistant",
     "title": "Client Success Partner",
     "baseline": false
+  },
+  "everbridge:a01d5745-a080-4112-92f4-2fe5a9363e09": {
+    "first_seen": "2026-12-31T11:21:00.165693+00:00",
+    "company": "Everbridge",
+    "title": "Account Executive",
+    "baseline": false
+  },
+  "weekdayworks:03fb62fb-bac3-4995-acae-7e27c1fa34dc": {
+    "first_seen": "2026-12-31T11:21:00.165693+00:00",
+    "company": "Weekday",
+    "title": "Clinical Quality Assurance Specialist",
+    "baseline": false
+  },
+  "weekdayworks:183ac90e-3b42-4551-9482-81089b64a3e1": {
+    "first_seen": "2026-12-31T11:21:00.165693+00:00",
+    "company": "Weekday",
+    "title": "Sr. Manager / AGM Sales (Residential/Commercial)",
+    "baseline": false
+  },
+  "getwingapp:b8a1c448-23a3-482f-b859-95084bccfc91": {
+    "first_seen": "2026-12-31T11:21:00.165693+00:00",
+    "company": "Wing Assistant",
+    "title": "IT Helpdesk Support (Full-Time) | 21661",
+    "baseline": false
+  },
+  "getwingapp:2fda8171-0e7d-402c-846a-b2726860a798": {
+    "first_seen": "2026-12-31T11:21:00.165693+00:00",
+    "company": "Wing Assistant",
+    "title": "Senior Bilingual Digital Marketing Specialist (Paid Social & Performance Marketing) | 21450",
+    "baseline": false
   }
 }
